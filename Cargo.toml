@@ -19,10 +19,10 @@ name = "watari"
 path = "src/main.rs"
 
 [dependencies]
-anyhow = "=1.0.104"
-env_logger = "=0.11.11"
-log = "=0.4.34"
-wl-clipboard-rs = "=0.9.4"
+anyhow = "=1.0.105"
+env_logger = "=0.11.12"
+log = "=0.4.35"
+wl-clipboard-rs = "=0.9.5"
 x11rb = { version = "=0.14.0", features = ["xfixes"] }
 
 [dev-dependencies]
